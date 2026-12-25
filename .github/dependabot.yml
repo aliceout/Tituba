@@ -1,0 +1,43 @@
+# Mises à jour de paquets : une PR groupée par mois et par projet.
+# Les versions majeures restent à part, elles demandent une lecture.
+#
+# Deux entrées npm : `services/payload` a son propre lockfile.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      site:
+        update-types: [minor, patch]
+    ignore:
+      # typescript-eslint et @astrojs/check ne prennent pas encore la 7.
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
+
+  - package-ecosystem: npm
+    directory: /services/payload
+    schedule:
+      interval: monthly
+    groups:
+      cms:
+        update-types: [minor, patch]
+    ignore:
+      # Versions dictées par Payload : à monter à la main, avec lui.
+      - dependency-name: lexical
+      - dependency-name: '@lexical/*'
+      - dependency-name: graphql
+        update-types: ['version-update:semver-major']
+      - dependency-name: nodemailer
+        update-types: ['version-update:semver-major']
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ['*']
