@@ -15,8 +15,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@fontsource/source-serif-4':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^6.0.2
+        version: 6.0.2
       '@lexical/link':
         specifier: 0.50.0
         version: 0.50.0(typescript@6.0.3)
@@ -882,8 +882,8 @@ packages:
   '@fontsource/jetbrains-mono@5.3.0':
     resolution: {integrity: sha512-fqDfB5I9f1p1TV486aUgB9t8zP84P0O1FtQR5Ol9vjwPy+S+EIGlVYm1cvj2W5shcZMTg2nZFdVMoH5wFu8a1A==}
 
-  '@fontsource/source-serif-4@5.3.0':
-    resolution: {integrity: sha512-yQz8xmIgMzks8zQbpuca3UYtjxK798XCyQAGdDXmzBgvV7sdoK6d0YvE9F9kiYxORCEMRBgGZDZsSYcXj5KvwA==}
+  '@fontsource/source-serif-4@6.0.2':
+    resolution: {integrity: sha512-HwTZsGKcDz1sfZpQdXyxc8CM1/HJ6m0O9IvUjsw7uSNe/q9Xmy9dCVS6VzPPeTDOf6xPdzk/BkL57fxlxuLOVw==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -3850,7 +3850,7 @@ snapshots:
 
   '@fontsource/jetbrains-mono@5.3.0': {}
 
-  '@fontsource/source-serif-4@5.3.0': {}
+  '@fontsource/source-serif-4@6.0.2': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
