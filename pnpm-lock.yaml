@@ -39,8 +39,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@fontsource/opendyslexic':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource/source-serif-4':
         specifier: ^5.3.0
         version: 5.3.0
@@ -661,8 +661,8 @@ packages:
   '@fontsource/jetbrains-mono@5.3.0':
     resolution: {integrity: sha512-fqDfB5I9f1p1TV486aUgB9t8zP84P0O1FtQR5Ol9vjwPy+S+EIGlVYm1cvj2W5shcZMTg2nZFdVMoH5wFu8a1A==}
 
-  '@fontsource/opendyslexic@5.3.0':
-    resolution: {integrity: sha512-BVYIW/ghc1U2iAghhYTN+GFWiZ3lnCy8Jf2KkZC23aHQHBNcMqKT718zckfqVxRx4qsXJmIMPWvczirRuhmtsg==}
+  '@fontsource/opendyslexic@6.0.0':
+    resolution: {integrity: sha512-6+Gt1/CnrnuQjbkzDKWdcvn0ja6tZ6H1LzJ38h72eUjKXMbMgAlmItY7JIFUnA9c/Q6uWGv7dcabBJQR1sg4EQ==}
 
   '@fontsource/source-serif-4@5.3.0':
     resolution: {integrity: sha512-yQz8xmIgMzks8zQbpuca3UYtjxK798XCyQAGdDXmzBgvV7sdoK6d0YvE9F9kiYxORCEMRBgGZDZsSYcXj5KvwA==}
@@ -3539,7 +3539,7 @@ snapshots:
 
   '@fontsource/jetbrains-mono@5.3.0': {}
 
-  '@fontsource/opendyslexic@5.3.0': {}
+  '@fontsource/opendyslexic@6.0.0': {}
 
   '@fontsource/source-serif-4@5.3.0': {}
 
