@@ -42,8 +42,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@fontsource/source-serif-4':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^6.0.2
+        version: 6.0.2
       astro:
         specifier: ^7.5.3
         version: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)
@@ -664,8 +664,8 @@ packages:
   '@fontsource/opendyslexic@5.3.0':
     resolution: {integrity: sha512-BVYIW/ghc1U2iAghhYTN+GFWiZ3lnCy8Jf2KkZC23aHQHBNcMqKT718zckfqVxRx4qsXJmIMPWvczirRuhmtsg==}
 
-  '@fontsource/source-serif-4@5.3.0':
-    resolution: {integrity: sha512-yQz8xmIgMzks8zQbpuca3UYtjxK798XCyQAGdDXmzBgvV7sdoK6d0YvE9F9kiYxORCEMRBgGZDZsSYcXj5KvwA==}
+  '@fontsource/source-serif-4@6.0.2':
+    resolution: {integrity: sha512-HwTZsGKcDz1sfZpQdXyxc8CM1/HJ6m0O9IvUjsw7uSNe/q9Xmy9dCVS6VzPPeTDOf6xPdzk/BkL57fxlxuLOVw==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -3541,7 +3541,7 @@ snapshots:
 
   '@fontsource/opendyslexic@5.3.0': {}
 
-  '@fontsource/source-serif-4@5.3.0': {}
+  '@fontsource/source-serif-4@6.0.2': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
