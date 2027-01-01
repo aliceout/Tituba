@@ -39,7 +39,7 @@
     "@payloadcms/ui": "3.97.0",
     "cross-env": "^10.1.0",
     "dotenv": "17.4.2",
-    "graphql": "^16.8.1",
+    "graphql": "^16.16.0",
     "jsdom": "^30.0.1",
     "jszip": "^3.10.2",
     "lexical": "0.50.0",
@@ -58,13 +58,13 @@
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "dotenv-cli": "^11.1.0",
-    "drizzle-kit": "0.31.10",
+    "drizzle-kit": "0.31.11",
     "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "prettier": "^3.10.3",
     "tsx": "^4.23.16",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.77.0"
+    "typescript-eslint": "^8.79.0"
   },
   "engines": {
     "node": ">=24.0.0",
